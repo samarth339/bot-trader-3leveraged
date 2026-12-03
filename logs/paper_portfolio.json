@@ -1,11 +1,11 @@
 {
-  "tqqq_shares": 17,
-  "cash": 8064.96,
-  "nlv": 8951.95,
+  "tqqq_shares": 8,
+  "cash": 8546.83,
+  "nlv": 8975.59,
   "peak_equity": 12056.06,
   "seed_capital": 10000.0,
-  "total_trades_ytd": 18,
-  "last_trade_date": "2026-11-24",
-  "last_fill_price": 49.0509,
+  "total_trades_ytd": 19,
+  "last_trade_date": "2026-12-03",
+  "last_fill_price": 53.5414,
   "inception_date": "2026-07-30"
 }

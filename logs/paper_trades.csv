@@ -86,3 +86,4 @@ date,regime,action,status,tqqq_shares_before,delta_shares,tqqq_shares_after,fill
 2026-12-01,high_vol,HOLD,no_action,17,0,17,,0,8064.96,8064.96,8921.25,8921.25,4.79,9.6,False,Within drift tolerance (4.8% < 5.0%)
 2026-12-02,high_vol,HOLD,no_action,17,0,17,,0,8064.96,8064.96,8951.95,8951.95,5.02,9.91,False,Within drift tolerance (4.9% < 5.0%)
 2026-12-03,high_vol,HOLD,executed,17,-9,8,53.5414,10,8064.96,8546.83,8976.08,8975.59,4.95,4.95,False,SELL 9 TQQQ (10.2% → 4.9%)
+2026-12-05,high_vol,HOLD,no_action,8,0,8,,0,8546.83,8546.83,8976.19,8976.19,4.95,4.78,False,Within drift tolerance (0.2% < 5.0%)
